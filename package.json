@@ -1,0 +1,12 @@
+{
+  "name": "mealsnap",
+  "version": "1.0.0",
+  "description": "AI-powered meal calorie scanner using Claude vision",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
